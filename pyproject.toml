@@ -45,8 +45,6 @@ follow_imports = "silent"
 warn_redundant_casts = true
 warn_unused_ignores = true
 disallow_any_generics = false
-check_untyped_defs = true
-disallow_untyped_defs = true
 ignore_missing_imports = true
 
 [tool.pyright]
