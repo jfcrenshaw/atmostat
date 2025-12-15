@@ -1,2 +1,3 @@
-# atmostat
-Modeling the statistics of atmospheric turbulence for astronomy
+# AtmoStat
+
+Atmospheric turbulence statistics for astronomy

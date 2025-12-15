@@ -1,0 +1,53 @@
+[project]
+name = "atmostat"
+version = "0.1.0"
+description = "Atmospheric turbulence statistics for astronomy"
+authors = [{name = "John Franklin Crenshaw", email = "jfcrenshaw@gmail.com"}]
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.13"
+dependencies = [
+    "numpy",
+    "scipy",
+    "vegas",
+]
+
+[project.urls]
+Homepage = "https://github.com/jfcrenshaw/atmostat"
+
+[project.optional-dependencies]
+dev = [
+    "matplotlib",
+    "pytest",
+    "black",
+    "isort",
+    "jupyterlab",
+    "flake8",
+    "mypy",
+]
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.mypy]
+follow_imports = "silent"
+warn_redundant_casts = true
+warn_unused_ignores = true
+disallow_any_generics = false
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+
+[tool.pyright]
+reportGeneralTypeIssues = false
